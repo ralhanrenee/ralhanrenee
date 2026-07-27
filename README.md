@@ -17,7 +17,7 @@ Computer Science (BSc Hons) | University of Reading | 2nd year | Seeking roles i
 
 ### Featured Projects
 
-#### [QR Code Generator](https://github.com/ralhanrenee/QR-Code-Generator-Python-Draft-1)
+#### [QR Code Generator](https://github.com/ralhanrenee/QR-Code-Generator-Final)
 Generates Version 1 QR Codes that are displayed on a seperate window and can be downloaded as a png file
 *   Pandas, ReedSolo, and numpy were used to create the QR Code and analysis.
 *   Generates an audit csv file that tracks the timestamp, unique ID, text content, version, error correction level, mask pattern, user-selected options and generation success. 
