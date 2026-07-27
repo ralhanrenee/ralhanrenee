@@ -25,7 +25,9 @@ Generates Version 1 QR Codes that are displayed on a seperate window and can be 
 
 
 #### [CRM](https://github.com/ralhanrenee/crm)
-tracks customer information, communications with the customer and tasks along with generating reports and reminders for tasks. Generates reports on customer activity, including communication frequency and task completion rates
+* tracks customer information, communications with the customer and tasks along with generating reports and reminders for tasks. Generates reports on customer activity, including communication frequency and task completion rates
+
+#### [AI]()
 ---
 
 ### Contact Details
